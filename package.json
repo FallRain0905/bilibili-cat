@@ -1,0 +1,10 @@
+{
+  "name": "bilibili-cat",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "gui": "node bili-audio-gui.mjs",
+    "audio": "node download-bili-audio.mjs"
+  }
+}

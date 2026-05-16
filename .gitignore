@@ -1,0 +1,6 @@
+node_modules/
+music-source/
+downloads/
+public/
+*.log
+cookies.txt
